@@ -4,6 +4,8 @@ require("dotenv").config()
 
 const mongoUri = process.env.MONGOURI
 
+console.log("Mongo URI:", mongoUri)
+
 const initializeDatabase = async () => {
     try {
         const connection = await mongoose.connect(mongoUri)
